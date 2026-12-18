@@ -9,7 +9,9 @@ function fmtDate(iso) {
 }
 
 fetch("data/seminars.csv?v=" + DATA_V).then(r => r.text()).then(text => {
-  const all = parseCSV(text).map((s, i) => ({ ...s, id: i }));
+  // Accept YYYY-MM-DD, or DD/MM/YYYY as Excel saves it in UK locale
+  const iso = d => { const m = (d || "").trim().match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/); return m ? `${m[3]}-${m[2].padStart(2, "0")}-${m[1].padStart(2, "0")}` : (d || "").trim(); };
+  const all = parseCSV(text).filter(s => (s.title || "").trim()).map((s, i) => ({ ...s, date: iso(s.date), title: s.title.trim(), id: i }));
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const upcoming = all.filter(s => new Date(s.date + "T12:00:00") >= today).sort((a, b) => a.date.localeCompare(b.date));
   const past = all.filter(s => new Date(s.date + "T12:00:00") < today).sort((a, b) => b.date.localeCompare(a.date));
