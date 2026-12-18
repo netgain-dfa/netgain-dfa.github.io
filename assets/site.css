@@ -314,3 +314,10 @@ p { margin: 0 0 1em; }
 .inst-glasgow .affil { color: var(--inst-glasgow); }
 .inst-aberdeen .affil { color: var(--inst-aberdeen); }
 .inst-durham .affil { color: var(--inst-durham); }
+
+/* Advertised studentships */
+.ads { list-style: none; margin: 0.4em 0 1.4em; padding: 0; max-width: none; }
+.ads li { display: grid; grid-template-columns: 4.6em 1fr; gap: 0.8em; padding: 9px 0; border-top: 1px solid var(--line); }
+.ads li:last-child { border-bottom: 1px solid var(--line); }
+.ad-code { font-weight: 600; color: var(--link); font-size: 0.92rem; padding-top: 1px; font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) { .ads li { grid-template-columns: 1fr; gap: 2px; } }
