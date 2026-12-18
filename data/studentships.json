@@ -1,0 +1,643 @@
+[
+ {
+  "code": "NG2701",
+  "department": "School of Biodiversity, One Health and Veterinary Medicine, University of Glasgow",
+  "supervisors": [
+   {
+    "name": "Chris Harrod",
+    "affiliation": "University of Glasgow",
+    "external": false
+   },
+   {
+    "name": "Darren Gröcke",
+    "affiliation": "Durham University",
+    "external": false
+   },
+   {
+    "name": "Katy Anderson",
+    "affiliation": "Forestry and Land Scotland",
+    "external": true
+   },
+   {
+    "name": "Tiffany Vlaar",
+    "affiliation": "University of Glasgow",
+    "external": false
+   },
+   {
+    "name": "Emily Waddell",
+    "affiliation": "University of Glasgow",
+    "external": false
+   }
+  ],
+  "title": "Beyond habitat scores: using food webs to test biodiversity net gain from human- and beaver-engineered habitat restoration",
+  "summary": [
+   "Biodiversity net gain and emerging nature markets reward landowners for improving nature, but gains are largely measured with habitat-based metrics that score area, distinctiveness and condition. These scores capture some key components of biodiversity, but not whether restoration rebuilds the trophic relationships and energy flows that sustain it. If scores rise without functional recovery, buyers may pay for gains that do not exist, undermining trust in the market.",
+   "This project will test whether biodiversity metrics capture a key component of functional recovery (trophic complexity) across contrasting habitats and restoration regimes at a landscape-scale in Loch Lomond and The Trossachs National Park. These include formerly managed oak woodlands left to recover with little intervention for up to 100 years, former conifer plantations replaced by broadleaf woodland and aquatic features through human engineering, and areas transformed by reintroduced beavers. Each regime alters light, leaf litter, water flow, nutrient cycling and the basal resources supporting woodland, stream and riparian food webs, but in different ways. Stable isotopes measure these changes directly, revealing which energy sources support consumers, how long food chains are and how diverse feeding roles are. They also trace aquatic energy and nutrients into riparian consumers, and terrestrial inputs into aquatic consumers, linking freshwater and woodland habitats that current metrics score separately.",
+   "Objectives:",
+   "1. Quantify how food web structure and basal resource use differ between plantation, passively recovering oak, human-restored, beaver-modified and native woodland, across terrestrial, riparian and aquatic habitats.",
+   "2. Measure the strength of aquatic-terrestrial and terrestrial-aquatic linkages across restoration regimes.",
+   "3. Calculate biodiversity metric scores for the same sites, including habitat and watercourse condition and the Nature Positive Initiative’s ‘State of Nature’ indicators, and test whether they track isotopic indicators of functional recovery under each regime.",
+   "4. Combine direct surveys (birds, mammals, fish, invertebrates, vegetation) and indirect monitoring (camera traps, passive acoustic loggers) with stable isotope data to build food web network models, and optimise monitoring design to identify the most costeffective way to assess functional gain and verify biodiversity units.",
+   "Scope: The project focuses on one conservation area under active restoration, using replicated plots spanning restoration types and stages, and a defined set of key consumers: aquatic and riparian invertebrates, fish, birds and mammals. It will not create a new metric. Instead, it will test and complement existing metrics and deliver a costed, transferable protocol for adding functional evidence to net gain monitoring."
+  ],
+  "profile": [
+   "This project would appeal to students excited by understanding how ecosystems function, rather than simply documenting which species are present. It is particularly well suited to those interested in ecological restoration, woodland and freshwater ecology, and the emerging fields of biodiversity net gain.",
+   "A strong interest in field ecology is essential. The project will suit candidates who enjoy working independently in challenging outdoor environments and are motivated by collecting high-quality ecological data. Experience conducting ecological surveys in upland, woodland and other remote rural environments would be highly advantageous, particularly where this has involved planning and delivering fieldwork autonomously.",
+   "Desirable skills include ecological survey techniques, advanced quantitative analysis, and experience with both direct and indirect biodiversity monitoring approaches. Practical field experience, relevant survey qualifications or licences, experience engaging with land managers, and a demonstrated ability to work safely and independently in demanding field conditions would be strong assets.",
+   "The project also offers opportunities to develop skills in stable isotope ecology, food web analysis, Bayesian modelling, machine learning and ecological network analysis. The ideal candidate will be motivated by applying ecological science to real-world conservation challenges and informing habitat restoration, nature recovery and biodiversity monitoring at landscape scales."
+  ],
+  "institution": "glasgow"
+ },
+ {
+  "code": "NG2702",
+  "department": "School of Health & Wellbeing, University of Glasgow",
+  "supervisors": [
+   {
+    "name": "Beatriz Goulao",
+    "affiliation": "University of Glasgow",
+    "external": false
+   },
+   {
+    "name": "Luis Loria Rebolledo",
+    "affiliation": "University of Aberdeen",
+    "external": false
+   },
+   {
+    "name": "Neil Chalmers",
+    "affiliation": "Public Health Scotland",
+    "external": true
+   },
+   {
+    "name": "Katherine Simpson",
+    "affiliation": "University of Glasgow",
+    "external": false
+   },
+   {
+    "name": "Evi Germini",
+    "affiliation": "University of Glasgow",
+    "external": false
+   }
+  ],
+  "title": "Communicating the co-benefits of biodiversity net gain: improving public awareness and support of healthcare estates",
+  "summary": [
+   "Biodiversity net gain (BNG) aims to ensure that land-use change leaves nature in a measurably better state than before development. In England, BNG is now a statutory planning requirement, while in Scotland planning policy (NPF4) requires biodiversity enhancement but without a mandatory metric or minimum target. Healthcare estates represent a significant yet underexplored opportunity for delivering biodiversity gains. Around half of the NHS Scotland estate consists of open green space accessible to patients, staff and local communities. If appropriately managed, these spaces could support biodiversity recovery, climate adaptation and public health, while helping reduce inequalities in access to nature [1].",
+   "Evidence suggests that NHS outdoor estates are highly valued by users, but engagement is uneven. Older people, women and individuals from lower-income backgrounds are less likely to use these spaces, and awareness of their potential benefits remains limited [2]. Research has also demonstrated public support for sustainability initiatives within healthcare settings and willingness to contribute financially towards them, with support influenced by how benefits are framed and communicated [3]. However, little is known about which messages are most effective in building awareness and support for naturebased investment, or whether biodiversity, health and climate-related benefits resonate differently across groups.",
+   "This project aims to determine how different stakeholders value the co-benefits of naturebased investment in healthcare estates and how these benefits should be communicated to build informed awareness and support for land-use decisions.",
+   "The study comprises four linked work packages. First, a mixed-methods review of academic and grey literature combined with stakeholder interviews will identify factors influencing support for nature-based investment and perceptions of benefits and barriers, leading to the development of a decision framework (RQ1). Second, a national survey incorporating a discrete choice experiment will quantify how different groups value biodiversity, health, climate mitigation and climate adaptation outcomes, particularly populations less likely to use healthcare estates (RQ2). Third, stakeholder workshops will codesign communication materials highlighting the most highly valued benefits and testing alternative framings, including biodiversity-only, health-focused and combined approaches (RQ3). Finally, a randomised survey experiment will evaluate which messages most effectively increase acceptability, support for investment and willingness to allocate resources to nature-based improvements, with subgroup analyses by age, income and gender (RQ4). Together, the findings will provide practical recommendations for communicating biodiversity enhancement initiatives across healthcare estates and informing future nature-recovery policy and practice.",
+   "References",
+   "[1] https://www.gov.scot/collections/scottish-household-survey/",
+   "[2] https://sefari.scot/sites/www.sefari.scot/files/2025-05/Report%20%20NHSS%20Outdoor%20Estate%20Value.pdf",
+   "[3] https://www.sciencedirect.com/science/article/pii/S027795362601035X"
+  ],
+  "profile": [
+   "The project is interdisciplinary and combines qualitative, quantitative and participatory approaches. Students should be interested in understanding public attitudes and preferences, engaging with stakeholders, and generating evidence to inform real-world policy and practice. An enthusiasm for environmental sustainability, biodiversity, climate adaptation, or the social determinants of health would be advantageous, but prior specialist knowledge in these areas is not essential.",
+   "Desirable skills include critical appraisal of evidence, clear written and verbal communication, and a willingness to work across disciplinary boundaries. Experience with qualitative research, survey methods, statistics, data analysis, or public involvement and engagement would be beneficial, although training will be provided. The project will suit a motivated student who enjoys both independent research and collaborative working, and who is keen to engage with policy-makers, healthcare organisations and community stakeholders.",
+   "Overall, the project offers an opportunity to contribute to emerging debates on biodiversity net gain, nature-based investment and public acceptability, while developing a broad and highly transferable methodological skillset."
+  ],
+  "institution": "glasgow"
+ },
+ {
+  "code": "NG2703",
+  "department": "School of Mathematics and Statistics, University of St Andrews",
+  "supervisors": [
+   {
+    "name": "Chris Sutherland",
+    "affiliation": "University of St Andrews",
+    "external": false
+   },
+   {
+    "name": "Philip Stephens",
+    "affiliation": "Durham University",
+    "external": false
+   },
+   {
+    "name": "Heather Reilly",
+    "affiliation": "NatureScot",
+    "external": true
+   },
+   {
+    "name": "Maria Chiara Iannino",
+    "affiliation": "University of St Andrews",
+    "external": false
+   }
+  ],
+  "title": "Developing the evidence for deer cull incentivisation that will deliver social, economic, and environmental good in Scotland",
+  "summary": [
+   "Scotland’s biodiversity and climate targets are, in some ways explicitly, linked to reducing deer densities. Most culling is done by private land managers whose decisions are shaped by sporting value, venison prices, labour costs, and tradition, rather than progress towards biodiversity targets. To close the gap between the industry of deer culling and nature-positive outcomes, while simultaneously supporting a circular economy, the Scottish Government and NatureScot are moving towards payments for culling female and juvenile deer. This is an investment of public money toward delivering a measurable ecological outcome, and yet, whether it works (the socioecology), and how it should be priced (economics), remain open questions. This PhD will provide an independent evidence base for deer cull incentivization.",
+   "Objectives",
+   "li:Learn from global evidence. Systematically review incentive schemes for wildlife and pest management worldwide, from bounty and invasive-species payments to agri-environment and payment-for-ecosystem-service programmes. The review will identify which design features deliver additional outcomes and which fail. This yields design principles for the Scottish scheme and a benchmark to judge it against.",
+   "li:Design and simulate spatio-temporal pricing strategies. Build a simulation model of deer populations, land-manager decisions, and incentive structures. The simulation will be parameterised from NatureScot data and the evidence review. Candidate strategies will be derived from existing environmental economics theory on how the price, as well as timing and risk of payments, may affect land managers’ behaviour. They will range from a blanket single price per deer, through regional or seasonal differentiation, to adaptive surge pricing in which rates rise where and when the shortfall in culling is greatest. Simulations will show which strategies deliver the most culling per pound under realistic uncertainty, and how much monitoring precision each requires. The most innovative strategies depend on near-real-time density estimation, developed jointly with the sister cohort 2 PhD Finding the middle ground, so the simulations also specify what monitoring must deliver.",
+   "li:Measure additionality and cost-effectiveness. Estimate what level of culling is attributable to payments by comparing participating and matched non-participating properties before and after scheme entry. This matched difference-in-differences design will estimate the causal effect of scheme entry on culling and potential spillovers between neighbouring properties. Translate this into public cost per additional deer culled and per unit of habitat improvement, accounting separately for venison revenue retained by land managers. We will use the results to validate the simulation model."
+  ],
+  "profile": [
+   "This project would suit a quantitatively minded student interested in how economic incentives can deliver nature recovery at scale. You might come from ecology, environmental science, environmental economics, geography or a related discipline. What matters most is an enthusiasm for working across ecology, economics and policy.",
+   "Desirable skills and experience (or a genuine willingness to learn):",
+   "li:Quantitative experience, such as statistical analysis in R",
+   "li:An interest in mammal ecology and wildlife management",
+   "li:Curiosity about how land managers make decisions",
+   "An enthusiasm for interdisciplinary research spanning ecology, economics and policy, including how they inform nature markets, would be a strong advantage. Training in the project's quantitative methods will be provided."
+  ],
+  "institution": "st-andrews"
+ },
+ {
+  "code": "NG2704",
+  "department": "Department of Anthropology, School of Social Science, University of Aberdeen",
+  "supervisors": [
+   {
+    "name": "Jo Vergunst",
+    "affiliation": "University of Aberdeen",
+    "external": false
+   },
+   {
+    "name": "Maresa Reill",
+    "affiliation": "Durham University",
+    "external": false
+   },
+   {
+    "name": "Roslyn Henry",
+    "affiliation": "University of Aberdeen",
+    "external": false
+   },
+   {
+    "name": "Joel Sellors-Moore",
+    "affiliation": "National Trust for Places of Historic Interest or Natural Beauty",
+    "external": true
+   }
+  ],
+  "title": "Engaging tenant farmers in nature recovery",
+  "summary": [
+   "Approximately one third of England’s farmland is tenanted (DEFRA, 2026), making tenant farmers important to both agriculture and the delivery of environmental objectives. As nature recovery initiatives including BNG expand, tenant farmers face expectations to contribute to environmental improvements on the land they manage. Their ability to do so, however, is shaped by their tenancy agreements, their landlords’ plans, and their own priorities that may include cultural values such as productivism. These considerations also bring significant uncertainty, and farmers must balance decisions about environmental management with the need to maintain viable businesses and secure their longer-term livelihoods. Existing research suggests that tenant farmers face challenges in implementing nature recovery approaches such as agroforestry that do not fit their tenancy timescales or other aspects of the owner-tenant relationship (Schmidt and Hassler 2026). Yet little is known about how these dynamics play out, or how organisations such as the National Trust that promote nature recovery through tenant farming create social and ecological effects on the landscape. With c.1,500 farm tenancies in England, the National Trust provides an opportunity to examine this in a wide range of landscapes and scales. This PhD will investigate the relationship between tenant farming and biodiversity net gain projects and make recommendations for successful outcomes.",
+   "Objectives",
+   "li:Explore the cultural, economic and environmental dynamics that shape tenant farmers’ willingness and ability to take part in land use change such as net gain.",
+   "li:Understand the extent to which governance arrangements such as tenancy terms impact engagement.",
+   "li:Examine how tenants and the National Trust understand ecological outcomes, and what this means for nature recovery and net gain on tenanted land.",
+   "li:Work with the National Trust and tenants to identify practical options that support resilient farm businesses and livelihoods alongside nature recovery and BNG.",
+   "Scope",
+   "This is a partnership with the National Trust in England. However, tenant farming is significant for nature recovery across Europe and beyond, and the research will be of interest to policy and practice on a wide scale.",
+   "Our research design includes:",
+   "li:a short survey to National Trust tenant farmers to explore attitudes and practices regarding nature restoration (O1, O2).",
+   "li:ethnographic fieldwork in a selected case study region or farm clusters to include interviews and farm visits (O1, O2).",
+   "li:work with the National Trust to review ecological outcomes on tenancies and follow the process of ‘live’ nature restoration projects (O3, O4)."
+  ],
+  "profile": [
+   "This project would appeal to a student keen to work at the intersection of social and ecological science with a focus on farming and biodiversity net gain. The student is likely to have a background in social science, such as social anthropology or a related discipline, but should be familiar or willing to become familiar with ecology as well.  Students should note the disciplinary mix of the supervisory team and be ready to work within this setting.",
+   "Fieldwork will be a key component of the PhD. The student will spend year one of the PhD undertaking doctoral training at the University of Aberdeen. They will be expected to conduct fieldwork with tenant farmers and the National Trust in England during year two. Year three will involve writing up the PhD thesis and potentially carrying out a work placement. The ability to move between university and field sites will therefore be important.",
+   "The student should also be prepared to take an active part in the interdisciplinary activities of the NETGAIN network, which involves a wide range of doctoral students and staff working on biodiversity net gain issues."
+  ],
+  "institution": "aberdeen"
+ },
+ {
+  "code": "NG2705",
+  "department": "School of Law, Durham University",
+  "supervisors": [
+   {
+    "name": "Katalin Sulyok",
+    "affiliation": "Durham University",
+    "external": false
+   },
+   {
+    "name": "Althea Davies",
+    "affiliation": "University of St Andrews",
+    "external": false
+   },
+   {
+    "name": "David Lowe",
+    "affiliation": "Warwickshire County Council",
+    "external": true
+   },
+   {
+    "name": "Carsten Meyer",
+    "affiliation": "Durham University",
+    "external": false
+   }
+  ],
+  "title": "Governing scientific discretion in Biodiversity Net Gain: Evidentiary reasonableness, interpretive dependence and ecological integrity in pre-degradation baseline reconstruction",
+  "summary": [
+   "England’s statutory Biodiversity Net Gain (BNG) regime strongly standardises biodiversity accounting, yet a science–law problem remains where qualifying habitat degradation precedes planning application. The statutory baseline must then represent the site’s biodiversity value immediately before degradation. Where evidence is insufficient, the law requires use of the “highest biodiversity value . . . reasonably supported by any available evidence”. This can require ecologists to infer former habitat type, extent and condition from potentially incomplete surveys, imagery, biological records and land-management information, leaving scope for legitimate scientific judgement and discretion within this highly standardised regulatory system.",
+   "This PhD asks when such reconstructions are ‘interpretively dependent’: when alternative legally admissible and scientifically defensible interpretations of the same evidence produce materially different BNG baselines and biodiversity-gain requirements. Discretion is not inherently problematic as ecological judgement may be necessary to reflect place-specific histories and uncertainty. However, where consequential alternatives exist, it creates risks of ‘science-washing’, i.e., selectively presenting a favourable interpretation as uniquely scientifically warranted.",
+   "The project has three objectives. First, it will examine how the statutory test of what is “reasonably supported” is operationalised across law and ecology. Doctrinal and comparative legal analysis, ecological guidance, published research and practitioner input will identify where rules constrain judgement, where scientifically legitimate discretion remains, and how selected legal contexts assess reasonableness of science-based evidence.",
+   "Second, it will quantify interpretive dependence through a controlled reconstruction experiment. Information-rich sites with detailed ecological records and substantial recent habitat change relevant to BNG’s anti-degradation provisions will provide reference benchmarks. The student will simulate realistic reduced-evidence scenarios and apply alternative, explicitly justified approaches to reconstructing habitat identity, extent and condition. Alternatives will be assessed for legal admissibility and scientific defensibility, and their ecological acceptability will be examined through structured engagement with ecological professionals. Their implications will be propagated through the statutory biodiversity metric to identify which evidential gaps and inferential choices create the greatest dependence on ecological judgement.",
+   "Third, it will evaluate the ecological and regulatory implications of this variation, including consequences for BNG outcomes and ecological ambition. It will develop governance responses, including clearer evidential requirements, explicit justification of assumptions, sensitivity analysis, disclosure of alternatives, and independent review. Structured decision-support, including multi-criteria decision analysis where appropriate, will compare alternative responses against legal, ecological, and practical objectives.",
+   "The focus is England’s statutory BNG regime, with wider lessons for nature markets and environmental governance wherever incomplete ecological evidence is translated into consequential regulatory decisions."
+  ],
+  "profile": [
+   "Ideal candidates are interested in how scientific evidence from ecology informs the development and evaluation of environmental law and policy. A strong interdisciplinary background and a genuine interest in working across disciplines are essential.\n\nThey may have training in a quantitative natural science, such as ecology or environmental science, and experience analysing data and interpreting results. Ideally, they will also bring introductory training in environmental law or policy, a strong interest in environmental decision-making, or experience in a policy setting. Relevant experience might include contributing to a consultation, preparing an evidence briefing or working with a public body or conservation organisation.\n\nAlternatively, they may have master’s-level training in law, environmental policy or both, alongside training in quantitative natural science or a strong interest in developing those skills. In either case, the ideal candidate will write clearly, think critically and be willing to learn from researchers in other disciplines and explain their reasoning to people with different kinds of expertise.",
+   "They should be keen to interview ecological experts and policy stakeholders and to combine the interview findings with quantitative analysis of ecological data. The candidate should possess basic skills, or should be interested in and be ready to acquire such skills, necessary to analyze legal texts, including judgments, and to appraise how different decision-making and governance models affect discretion of both scientific and policy decision-makers."
+  ],
+  "institution": "durham"
+ },
+ {
+  "code": "NG2706",
+  "department": "School of Health and Wellbeing, University of Glasgow",
+  "supervisors": [
+   {
+    "name": "Katherine Simpson",
+    "affiliation": "University of Glasgow",
+    "external": false
+   },
+   {
+    "name": "Chris Sutherland",
+    "affiliation": "University of St Andrews",
+    "external": false
+   },
+   {
+    "name": "David Jarrett",
+    "affiliation": "British Trust for Ornithology",
+    "external": true
+   },
+   {
+    "name": "Thomas Bodey",
+    "affiliation": "University of Aberdeen",
+    "external": false
+   }
+  ],
+  "title": "Incentivising positive biodiversity outcomes from peatland restoration",
+  "summary": [
+   "Scotland has committed £250 million to restore 250,000 hectares of degraded peatland by 2030; England’s Environmental Improvement Plan targets around 280,000 hectares by 2050. Delivery depends on public funding alongside private finance, increasingly through the Peatland Code; the UK’s voluntary carbon standard; and, potentially, biodiversity credits. While beneficial for carbon sequestration, large-scale peatland-focused restoration has the potential to deliver many ecosystem-wide benefits, including for ground nesting bird communities, many of which are scarce or declining, and are high conservation priorities. However, Ritson et al. (2025) project substantial losses in climatically suitable area for blanket bog across Britain by 2061–2080 under all emissions scenarios, with a marked north–south divide and western Scotland retaining most suitability. Meanwhile, whether landholders participate in landscape restoration will depend on the incentives available (Nthambi et al., 2024).",
+   "While birds are assumed to benefit from peatland restoration, few studies have formally documented how and why bird populations respond to restoration of degraded peatland. Responses to peatland restoration could be driven by changes in vegetation cover, availability of invertebrate food, hydrology, nesting habitat or predation pressure. This evidence gap was highlighted in a 2026 NatureScot/Peatland ACTION review and at the 2026 NETGAIN Annual Conference. The BTO has identified bird responses to peatland restoration as a priority area for research.",
+   "This project, co-developed with the BTO, asks: how can peatland restoration incentives deliver positive and resilient outcomes for birds under a changing climate?",
+   "Three linked objectives address this.",
+   "1. Quantify bird responses to peatland restoration. The student will review existing literature and identify information gaps. Using data from long-term BTO monitoring schemes and other datasets collected from landscapes where peatland restoration has been carried out, the student will quantify avian responses to peatland condition and restoration.",
+   "2. Establish the mechanisms. Fieldwork will examine associations between peatland condition, invertebrate availability and bird abundance, using environmental sensor networks alongside passive acoustic monitoring and field surveys. The balance of methods and focal species will be shaped by the student’s interests and strengths. This will inform how peatland ecosystems respond to climate change.",
+   "3. Predict peatland-biodiversity benefits under alternative incentives and climate scenarios. Informed by objectives 1 and 2, the student will develop a regional agentbased eco-economic model coupling species abundance to landowner decisions. This will extend existing approaches to include spatiotemporal dependencies in population dynamics, spatial correlation in landowner behavioural responses and costing practicalities to a range of incentivisation schemes."
+  ],
+  "profile": [
+   "This project would suit a student who wants their ecological research to shape real-world decisions. It brings together ornithology, statistical ecology and environmental economics. We are looking for someone who is excited to work across disciplines and wants their evidence to inform peatland restoration and nature finance.",
+   "Applicants will usually have a degree in ecology, zoology, environmental science or a related subject. We also welcome applicants from quantitative backgrounds who have a strong interest in ecology. Desirable skills and interests include:",
+   "li:enthusiasm for birds, peatlands or upland ecosystems, and for fieldwork in remote landscapes;",
+   "li:some experience of data analysis in R or a similar language, and a willingness to develop advanced skills in statistical and spatial modelling;",
+   "li:curiosity about economics and land-use decisions, and the motivation to learn agent-based modelling;",
+   "li:an interest in working with policy and practice partners, including the British Trust for Ornithology.",
+   "Experience of bird identification, bioacoustics or invertebrate sampling, or of environmental economics applied to conservation management and landholder decision-making, would be an advantage but is not essential; the project will be shaped around the student's strengths. Above all, we want someone who is motivated to learn and keen to make a positive environmental difference."
+  ],
+  "institution": "glasgow"
+ },
+ {
+  "code": "NG2707",
+  "department": "Department of Archaeology/School of Geosciences, University of Aberdeen",
+  "supervisors": [
+   {
+    "name": "Michael Stratigos",
+    "affiliation": "University of Aberdeen",
+    "external": false
+   },
+   {
+    "name": "Althea Davies",
+    "affiliation": "University of St Andrews",
+    "external": false
+   },
+   {
+    "name": "Bruce Mann",
+    "affiliation": "University of Aberdeen",
+    "external": false
+   },
+   {
+    "name": "Derek Alexander",
+    "affiliation": "National Trust for Scotland",
+    "external": true
+   },
+   {
+    "name": "Daniel Rhodes",
+    "affiliation": "National Trust for Scotland",
+    "external": true
+   }
+  ],
+  "title": "Incorporating the past in a nature positive future: the Historic Environment and Net Gain",
+  "summary": [
+   "As nature restoration through Net Gain becomes widespread, trade-offs with the historic environment will increasingly arise. The historic environment encompasses archaeological remains and sediments with palaeoenvironmental potential, providing most of our knowledge of past human-environment interactions. For 40 years, policy and regulation have required these records to be preserved in situ or, where this is not possible, ‘by record’ through appropriate archaeological investigation. However, many nature restoration activities under Net Gain are not yet subject to mandatory assessment of their impacts on the historic environment. Current practice therefore lags behind recent recommendations for Scotland’s Planning Biodiversity Metric, which explicitly recognise protected environmental and archaeological archives as a desirable attribute of restored and functional peatland (Anderson et al. 2026). Furthermore, the potential benefits of better baselines and additional ‘Gains’ through improved cultural heritage preservation are not yet realised. This is recognised as a significant risk by organisations with joint heritage and nature conservation responsibilities. Addressing these trade-offs and realising additional benefits requires greater interdisciplinary collaboration and integration of archaeological and palaeoecological expertise into Net Gain.",
+   "This PhD aims to integrate the historic environment into Net Gain by addressing two key questions:",
+   "1. How can harmful trade-offs between historic environment preservation and emerging Scottish Net Gain legislation be avoided through improved policy and practice?",
+   "2. How can integrating the historic environment into Net Gain improve biodiversity outcomes and account for heritage values in natural capital assessments?",
+   "Three work packages, aligned with project objectives, will address these questions:",
+   "Objective 1 – Review existing practice in Scotland and the wider UK.",
+   "Work Package 1: Examine trade-offs between historic environment preservation and nature restoration within existing regulatory frameworks. This will involve assessing existing practice in collaboration with the Association for Local Government Archaeologists, Aberdeenshire Council and the National Trust for Scotland.",
+   "Objective 2 – Develop approaches to integrating the historic environment into Net Gain through Scottish wetland case studies.",
+   "Work Package 2: Undertake assessments of specific wetland environments, cross-sectoral expert elicitation and scenario modelling across Scottish wetland case studies. Working with heritage and restoration practitioners, the research will identify how historic environment considerations can inform restoration baselines, support Net Gain and strengthen natural capital accounting.",
+   "Objective 3 – Communicate the importance of the historic environment for Net Gain.",
+   "Work Package 3: Develop a Net Gain and Historic Environment protocol and guidance, supported by training opportunities with the Scottish lead of the Association of Local Government Archaeological Officers. This guidance will inform emerging Scottish legislation and policy and be disseminated through a network including NatureScot, RSPB, Highlands Rewilding, SEPA and Historic Environment Scotland."
+  ],
+  "profile": [
+   "The candidate will hold an undergraduate degree and/or Master's degree in a relevant subject, such as Archaeology, Heritage, Ecology, Conservation or Environmental Science. An enthusiasm for interdisciplinary research, alongside a willingness to engage with different academic and professional perspectives, will be particularly valuable.",
+   "Desirable experience:",
+   "li:GIS applications for archaeological heritage mapping.",
+   "li:Archaeological survey and/or excavation experience, particularly in the UK.",
+   "li:Professional experience in nature restoration or ecological conservation.",
+   "li:Professional experience in commercial archaeology.",
+   "li:Experience of local authority planning and development control."
+  ],
+  "institution": "aberdeen"
+ },
+ {
+  "code": "NG2708",
+  "department": "Department of Biosciences, Durham University",
+  "supervisors": [
+   {
+    "name": "Andreanna Welch",
+    "affiliation": "Durham University",
+    "external": false
+   },
+   {
+    "name": "Nicholas Hanley",
+    "affiliation": "University of Glasgow",
+    "external": false
+   },
+   {
+    "name": "Adrian Moguel y Anza",
+    "affiliation": "Shearwater Commodities Research",
+    "external": true
+   },
+   {
+    "name": "Judith Covey",
+    "affiliation": "Durham University",
+    "external": false
+   }
+  ],
+  "title": "Nature Markets in a Volatile World: Farmer Decisions and Biodiversity Credit Supply",
+  "summary": [
+   "Nature markets allow individuals, land managers, and businesses to buy and sell the benefits that healthy natural environments provide (i.e. nature credits). Purchasing biodiversity credits to compensate for environmental damage is well-established. However, much less is known about what motivates land managers to create them, particularly when this competes with other land uses and involves uncertain costs and returns.",
+   "Agriculture occupies approximately 44% of Earth’s habitable land and therefore offers substantial potential for biodiversity-credit creation. Farmers must choose between conventional approaches, biodiversity-friendly practices (e.g. organic certification and associated crop premiums), or managing land to generate biodiversity credits. These choices depend on interacting ecological, behavioural, and economic factors. Farmers vary in their environmental values and perceptions, while their land differs in biodiversity. They also vary in attitudes to financial risk as changing land management could yield less income than continued conventional production. These risks change as market prices fluctuate, altering the relative attractiveness of agricultural production and biodiversity credit creation. Farmers may therefore value biodiversity but avoid changing management when financial risks are high.",
+   "This project will determine how ecological, behavioural and economic factors influence farmers’ decisions to generate biodiversity credits, and how these decisions affect overall credit supply. The project has three objectives: (i) determine whether farmers’ environmental values, perceptions of farm biodiversity and measured biodiversity predict their intention to generate biodiversity credits; (ii) determine how farmers’ perceptions of and attitudes towards financial risk influence whether these intentions translate into land-management decisions, particularly under volatile commodity prices and changing premiums for biodiversity-friendly products; and (iii) use economic simulations to determine how these ecological, behavioural and economic factors interact to affect the creation and overall supply of biodiversity credits. We will compare two contrasting production contexts: UK livestock farming and West African cocoa production. Shearwater Commodities Research has identified substantial recent cocoa price volatility, while UK livestock prices have been comparatively stable. This contrast will test how market uncertainty affects decisions and the resilience of biodiversity-credit supply.",
+   "The student will combine farm biodiversity assessment using remote monitoring and environmental DNA with farmer interviews and economic simulation modelling. Comparing farmers’ perceptions with measured biodiversity will reveal whether ecological knowledge and farm starting condition predict intentions to participate. Behavioural findings and commodity-market data will then inform simulations of credit supply. This interdisciplinary, co-created approach will connect ecological evidence, farmer decisionmaking and market dynamics through industry-partnered research."
+  ],
+  "profile": [
+   "We are looking for a student who is interested in how biodiversity, human decision-making, and economic uncertainty interact to shape conservation outcomes. This interdisciplinary PhD would suit applicants with a background in ecology, environmental or agricultural sciences, economics, psychology, and/or geography. Some experience with scripting (e.g. R, Python, bash) or Linux-based computing environments would be advantageous. The student will develop skills in several areas, including field work in the UK and overseas, biodiversity monitoring, environmental DNA analysis and bioinformatics, interviews and qualitative analysis, assessment of historical commodity prices, and economic simulation modelling.",
+   "Training will be supported by an interdisciplinary supervisory team and collaborators, with opportunities to work across academic and industry settings, including an external placement. Students will be based primarily in Durham and will join a supportive, interactive lab and the wider Biodiversity and Environment Research Group, connecting researchers working across biological scales and methodological approaches. We are particularly interested in students who enjoy tackling complex environmental questions and are keen to develop skills beyond their existing discipline."
+  ],
+  "institution": "durham"
+ },
+ {
+  "code": "NG2709",
+  "department": "Department of Biosciences, Durham University",
+  "supervisors": [
+   {
+    "name": "Stephen Willis",
+    "affiliation": "Durham University",
+    "external": false
+   },
+   {
+    "name": "Andrew Whitehouse",
+    "affiliation": "University of Aberdeen",
+    "external": false
+   },
+   {
+    "name": "Matt Livesey",
+    "affiliation": "Natural England",
+    "external": true
+   },
+   {
+    "name": "Ken Smith",
+    "affiliation": "Woodpecker Network",
+    "external": true
+   },
+   {
+    "name": "Mark Eaton",
+    "affiliation": "UK Rare Breeding Bird Programme",
+    "external": true
+   },
+   {
+    "name": "Chris Sutherland",
+    "affiliation": "University of St Andrews",
+    "external": false
+   }
+  ],
+  "title": "The potential role for Biodiversity Net Gain (BNG) woodland enhancement to benefit scarce breeding birds, and people",
+  "summary": [
+   "Background: Across the UK, birds are used as a key barometer of ecological health due largely to their ease of recording and trophic representation. However, monitoring is frequently lacking for scarce species; despite being the targets of biodiversity schemes, including BNG in England (via the inclusion of Local Nature Recovery Strategy [LNRS] in BNG). Woodland birds have declined markedly in recent decades, faster than birds in other habitats. The greatest potential for BNG to halt these declines is by enhancing existing woods, with potential for additional, wider benefits. Such enhancement could benefit woodland specialist LNRS species such as Willow Tit (WT) and Lesser-spotted Woodpecker (LSW).",
+   "Aim: In this project, we will explore features of woodlands that maximise conditions for specialist woodland birds, and the extent to which BNG and other enhancement schemes can enable biodiversity gain and associated human benefits.",
+   "Key Objectives: Our project has three primary objectives: (1) to better understand the occurrence and productivity of selected scarce birds across woodland types; (2) to explore how woodland management strategies and habitat differences affect these species; and (3) explore how woodland managed for biodiversity is valued by people. This latter objective explores a potential conundrum in achieving the conservation versus well-being goals of BNG, whereby large remote woodlands could maximise biodiversity whilst smaller, periurban sites could maximise well-being impacts.",
+   "Methods: Throughout, we rely on approaches with which the team is already familiar, so are well placed to execute with minimum project risk. We will focus principally on two scarce woodland species (LSW & WT), using automated acoustic monitoring to understand their occurrence and productivity. LSW has <1000 pairs in the UK, and WT is the UK’s fastest declining bird. Both have population strongholds in our study areas (Durham and Hampshire). We will use time-synchronised audiomoth+GPS units across key sites for both species, to triangulate vocalisations, and hence estimate densities. These will be partnered by audiomoth deployment at nest-holes to assess breeding success acoustically. We will relate habitat data to site use and breeding success, and will pair this with national analyses using UK-wide occurrence and satellite-derived habitat data. To quantify human value and well-being, we will undertake structured questionnaires, unstructured interviews, and playback experiments (artificially enhancing woodland soundscapes), with responses related to features of the habitats. This interdisciplinary approach, combining monitoring, habitat analyses and human values, will be fed-back into BNG and related policy."
+  ],
+  "profile": [
+   "We seek ambitious applicants interested in exploring how woodland enhancement can benefit scarce breeding birds and, separately, which aspects of woodlands appeal to people. The project will require extensive field-based research, to deploy ecological monitoring equipment both regionally and nationally, working closely with conservation stakeholders. It will have a sizeable acoustic ecology element, and will appeal to those with interests in ornithology and the use of technology in ecological monitoring.",
+   "The project involves numerous conservation organisation, exposing the student to key players in UK biodiversity conservation. It also offers excellent potential to produce high-quality publications. Desirable skills for the PhD include an understanding of UK birds and their monitoring (including automated monitoring), and a knowledge of woodland conservation management. An ability to drive to field sites is essential. The student will be trained in all required skills, including fieldwork, data collation and analysis, whilst also being trained, as part of the NETGAIN cohort, in skills of broader relevance to biodiversity and nature markets.",
+   "We are seeking high-calibre applicants with an excellent first degree and excellent communications skills, with an ability to work independently but also as part of a team."
+  ],
+  "institution": "durham"
+ },
+ {
+  "code": "NG2710",
+  "department": "Institute of Biological and Environmental Sciences, School of Biological Sciences, University of Aberdeen",
+  "supervisors": [
+   {
+    "name": "Pete Smith",
+    "affiliation": "University of Aberdeen",
+    "external": false
+   },
+   {
+    "name": "Katherine Simpson",
+    "affiliation": "University of Glasgow",
+    "external": false
+   },
+   {
+    "name": "Maddy Giles",
+    "affiliation": "James Hutton Institute",
+    "external": true
+   },
+   {
+    "name": "Jill Robbie",
+    "affiliation": "University of Glasgow",
+    "external": false
+   },
+   {
+    "name": "Jo Riggall",
+    "affiliation": "Plantlife",
+    "external": true
+   }
+  ],
+  "title": "Soil Carbon Dynamics and Market Mechanisms for Species-Rich Grassland Restoration",
+  "summary": [
+   "Species-rich grasslands are among the most biodiverse habitats in the UK but have been extensively lost due to agricultural intensification. Restoring improved grasslands to species-rich systems is recognised as a nature-based solution with ecological and climate benefits. While woodland and peatland restoration are supported by carbon market frameworks, no equivalent mechanism exists for grasslands. This PhD project will examine whether a soil carbon credit linked to grassland restoration can be ecologically credible, economically viable, and aligned with policy frameworks.",
+   "The project has three interlinked objectives:",
+   "1. Develop a soil carbon metric for species-rich grasslands",
+   "Using a space-for-time approach, the student will sample grasslands at stages in the transition from species-poor to species-rich. Soil organic carbon, mineral-associated organic matter (stabilised carbon), and microbial carbon use efficiency (a proxy for carbon sequestration rates) will be measured across multiple soil depths and sites. This will allow comparison of accumulation rates between sites, identification of optimal monitoring depths, and assessment of how grass diversity and management influence carbon storage.",
+   "2. Translate ecological data into a credit framework",
+   "Using the soil carbon metric (1), the student will apply an ecological-economic modelling framework developed by Simpson et al (2022) to predict the likelihood of uptake of a grassland carbon credit by land managers in two case studies. The model evaluates how payment mechanisms could incentivise land management changes on improved grassland systems, allowing prediction in the change of soil carbon under alternative management practices and the potential benefit to three species- based ecological indicators. Analysis outputs will inform the design of a conceptual credit framework, linking measurable ecological improvements to realistic and implementable incentive structures.",
+   "3. Evaluate the feasibility of a soil carbon credit for grassland restoration",
+   "The student will conduct a scoping review of existing credit schemes, including peatland and woodland, to understand credit definitions, incentive structure, and uptake drivers among landholders and investors. Building on this evidence, semi-structured interviews with farmers, land managers, investors, and policymakers will explore attitudes toward a grassland carbon credit, perceived barriers, and the appeal of voluntary versus regulatory-based incentives. Responses will be analysed to identify factors affecting uptake, including preferred payment types, monitoring requirements, and the perceived value of ecological outcomes. The conceptual credit will then be mapped against existing market and policy mechanisms to assess feasibility, potential uptake, and alignment with objectives, providing a basis for designing effective incentives that encourage measurable land management change at scale."
+  ],
+  "profile": [
+   "This project would suit a student interested in soil science, ecology and policy, who is motivated to apply their expertise to real-world environmental challenges, particularly at the intersection of biodiversity restoration, soil carbon, and environmental governance. It will appeal to someone keen to understand how changes in land management influence soil carbon dynamics in grasslands, and how this evidence can inform wider environmental decision-making.",
+   "Desirable skills and interests include a background in soil science, ecology, environmental science, or another related discipline, with particular interest in soil carbon, biogeochemical cycling, land management, and relationships between biodiversity and ecosystem function. The project will suit a student comfortable with fieldwork, laboratory analysis, and quantitative data handling across multiple sites and soil depths. An interest in learning qualitative interview methods with people and policy analysis is necessary.  An interest in environmental economics, governance, or incentive design, (e.g. agri-environment schemes or carbon and nature markets) is also desirable, though not essential. The project will also involve engagement with non-academic stakeholders to explore feasibility and uptake of different management approaches, so openness to applied, interdisciplinary research is important.",
+   "Overall, this project will suit a curious and motivated student who enjoys working across disciplines and on real-world environmental challenges.  The project is ideal for someone who wants to develop strong scientific skills while contributing to research that supports nature, land management and policy."
+  ],
+  "institution": "aberdeen"
+ },
+ {
+  "code": "NG2711",
+  "department": "School of Mathematics & Statistics, University of Glasgow",
+  "supervisors": [
+   {
+    "name": "Tiffany Vlaar",
+    "affiliation": "University of Glasgow",
+    "external": false
+   },
+   {
+    "name": "Philip Stephens",
+    "affiliation": "Durham University",
+    "external": false
+   },
+   {
+    "name": "Thomas Hodgson",
+    "affiliation": "CreditNature",
+    "external": true
+   },
+   {
+    "name": "Joel Sellors-Moore",
+    "affiliation": "National Trust",
+    "external": true
+   },
+   {
+    "name": "Colin Torney",
+    "affiliation": "University of Glasgow",
+    "external": false
+   }
+  ],
+  "title": "Towards increased confidence and public engagement in targeted AI-based frameworks for biodiversity monitoring",
+  "summary": [
+   "This project aims to enhance the reliability of AI approaches for biodiversity monitoring with high site-specific accuracy, increasing trust and supporting more consistent and transparent BNG assessment and reporting. Starting from large pre-trained AI models trained on global datasets such as iNaturalist, the project will fine-tune targeted models for specific National Trust sites with limited local data availability to improve recognition of local plant and animal species while embedding calibrated measures of uncertainty to quantify and communicate the reliability of AI-generated classifications. The project will investigate how different modeling choices and evaluation metrics affect downstream ecological metrics, increasing the consistency and reliability of AI-based frameworks for BNG assessment. The designed pipeline aims to minimise the carbon footprint associated with AI model training and inference, reporting on the trade-off between accuracy, reliability, and sustainability. By working towards high accuracy and reliability even on low-quality and potentially biased data (for example, smartphone images taken by visitors or community groups), the project lays the foundation for the development of future public-facing tools that can empower the public to directly contribute biodiversity data to BNG initiatives and connect them with nature.",
+   "Objectives:",
+   "1. Develop and evaluate site-specific AI models for accurate identification of local plant and animal species, incorporating calibrated uncertainty estimates while balancing performance, reliability, and carbon footprint.",
+   "2. Quantify how AI methodological and evaluation choices influence ecological indicators and BNG assessment outcomes.",
+   "3. Develop and evaluate methodology to integrate unstructured citizen science biodiversity observations within the AI-enabled BNG pipeline."
+  ],
+  "profile": [
+   "A degree or higher qualification in a relevant field with a component of mathematics (such as Physics, Computing Science, AI, Statistics, Mathematical Ecology, or related fields) and prior programming experience is desirable. Further, an interest in deep learning, ecology, and citizen science approaches is expected."
+  ],
+  "institution": "glasgow"
+ },
+ {
+  "code": "NG2712",
+  "department": "School of Biodiversity, One Health and Veterinary Medicine, University of Glasgow",
+  "supervisors": [
+   {
+    "name": "Luca Nelli",
+    "affiliation": "University of Glasgow",
+    "external": false
+   },
+   {
+    "name": "Chris Sutherland",
+    "affiliation": "University of St Andrews",
+    "external": false
+   },
+   {
+    "name": "Claire Howe",
+    "affiliation": "Natural England",
+    "external": true
+   },
+   {
+    "name": "Nicholas Hanley",
+    "affiliation": "University of Glasgow",
+    "external": false
+   },
+   {
+    "name": "Louise Ramsay",
+    "affiliation": "Bamff Wildland",
+    "external": true
+   }
+  ],
+  "title": "What is a beaver worth? A spatially explicit, uncertainty-first and value-plural framework for the ecosystem-service economics of species reintroductions",
+  "summary": [
+   "Species reintroductions can restore ecological processes and deliver benefits for people, including flood mitigation, improved water quality, carbon sequestration and biodiversity gains. However, their economic value is difficult to assess. Benefits emerge over time, often extend beyond the sites where restoration occurs, and depend on uncertain ecological outcomes. The costs of reintroduction and subsequent management, meanwhile, tend to fall on local landowners and communities. Existing valuation methods rarely account for these differences in timing, location and uncertainty.",
+   "This project will develop a spatially explicit, uncertainty-first approach to assessing the ecosystem-service economics of species reintroductions, using Eurasian beaver (Castor fiber) restoration in Britain as its main case study. It has four objectives:",
+   "1. Value pluralism: Develop a set of transparent rules (a value ledger) to distinguish benefits that can be valued in monetary terms from those better expressed through non-monetary measures, considered through deliberation or recognised without assigning a single value. This will help prevent inappropriate monetary valuation and double counting of benefits.",
+   "2. Spatial incidence: Model the spatial flows of ecosystem services from reintroduced populations and restored habitats to their beneficiaries, quantifying how benefits and costs are distributed among stakeholders and across geographical and administrative boundaries.",
+   "3. Time and uncertainty: Assess how ecosystem-service benefits change as populations establish, accounting for uncertainty throughout the modelling and valuation process. Bayesian modelling, real-options valuation and value-of-information analysis will help establish when benefits might arise and where further monitoring would be most useful.",
+   "4. Transferability: Test the framework’s transferability to an additional reintroduced species through a proof-of-principle application, using benefit-transfer approaches and explicitly quantifying the associated uncertainty.",
+   "The project will combine ecological population models, ecosystem-service production functions, spatial mapping and economic valuation in an open, reproducible tool. Calibration will draw on established beaver populations, including those in Tayside, the River Otter and the River Stour, alongside available hydrological, habitat and environmental-economic data. Collaboration with Bamff Wildland will provide opportunities to draw on practical restoration experience and potentially additional monitoring data from its long-established beaver project. A worked catchment application will demonstrate its practical use, producing spatially resolved estimates of benefits and costs with explicit uncertainty bounds.",
+   "The project will provide a transferable methodological approach to evaluating the economic consequences of species reintroductions, supporting more transparent and evidence-based decisions about investment in nature recovery."
+  ],
+  "profile": [
+   "This project will appeal to applicants interested in species reintroductions, ecological restoration and the challenge of assessing their benefits for people and nature. It is particularly suited to someone who enjoys working across disciplinary boundaries and wants to combine ecological evidence with spatial analysis and environmental economics.",
+   "A background in ecology, environmental science, geography, economics, statistics or a related quantitative discipline would be welcome. Desirable skills include experience of data analysis and statistical modelling (for example in R or Python), GIS or spatial data, and an interest in ecosystem services or economic valuation. Applicants do not need to arrive with expertise in all these areas: the project offers opportunities to develop skills in Bayesian modelling, ecological and economic analysis, and reproducible research.",
+   "We are looking for a curious, independent researcher who is comfortable learning new methods, communicating across disciplines and working collaboratively with conservation practitioners and external partners."
+  ],
+  "institution": "glasgow"
+ },
+ {
+  "code": "NG2713",
+  "department": "School of Mathematics and Statistics, University of St Andrews",
+  "supervisors": [
+   {
+    "name": "Fergus Chadwick",
+    "affiliation": "University of St Andrews",
+    "external": false
+   },
+   {
+    "name": "Katherine Simpson",
+    "affiliation": "University of Glasgow",
+    "external": false
+   },
+   {
+    "name": "Tom Jameson",
+    "affiliation": "Forest Research",
+    "external": true
+   },
+   {
+    "name": "Gerry Hough",
+    "affiliation": "University of Aberdeen",
+    "external": false
+   }
+  ],
+  "title": "When does forest wilding provide greater societal value? Integrating ecological, economic and ethical evidence for forest-management decisions",
+  "summary": [
+   "Publicly owned forests must increasingly deliver multiple, potentially competing, benefits, including timber production, biodiversity, carbon storage and recreation. Forestry England’s emerging Wild Areas represent an important shift towards management approaches that give greater priority to natural processes. However, the ecological consequences of this transition are complex and difficult to predict; its economic costs and benefits are unevenly distributed, and many of its social and ethical implications cannot readily be captured through monetary valuation.",
+   "This project asks: when, where and under what circumstances do different forestry management approaches provide the greatest overall societal value?",
+   "The student will investigate the ecological, economic and ethical trade-offs associated with three alternative management pathways: conventional timber production, lower-impact silvicultural systems, and forest management dominated by natural processes.",
+   "Four linked objectives will address this question:",
+   "1. Establish an ethical framework for forest-management decisions. Apply approaches from environmental ethics to reflect on the values that ground ecological and social goals for land management and nature restoration. Particular attention will be given to obligations towards biodiversity, nature-based solutions, future generations, local communities and the responsible stewardship of public land.",
+   "2. Quantify ecological consequences. Develop statistical models combining forest inventory, ecological monitoring and management data to estimate biodiversity and woodland-structure outcomes under alternative pathways, accounting for environmental variation, uncertainty and delayed ecological responses.",
+   "3. Evaluate economic trade-offs and their distribution. Use market prices and benefit transfer to value timber, carbon and recreation under each management pathway, and trace how costs and benefits fall on Forestry England, local supply chains, visitors and future generations. Review what non-market valuation can and cannot represent, and assess whether nature markets reward the benefits society values.",
+   "4. Develop an integrated decision-making framework. Combine ecological predictions, economic analysis and ethical reasoning to evaluate management scenarios, identifying circumstances where different pathways are preferable, where trade-offs remain unresolved, and decision-making under uncertainty.",
+   "Using Forestry England’s Wild Areas as a case study (already covering a combined 10000ha), the research will focus a manageable selection of forest types and management scenarios. Working with Forest Research and Forestry England, the student will develop a practical decision-support framework that explicitly represents competing values rather than assuming that all outcomes are reduceable to a common monetary measure.",
+   "The project will contribute to a wider programme of research developing a professional ethics framework for conservationists, extending approaches initiated through an existing NETGAIN PhD into the context of forest restoration and land-use change."
+  ],
+  "profile": [
+   "This project would suit a curious, intellectually ambitious student who is drawn to big questions about how society should value and manage nature, and who wants their research to inform real decisions. It will appeal to someone who is comfortable working across disciplinary boundaries and enjoys the challenge of bringing quantitative evidence and ethical argument into dialogue, rather than treating them as separate exercises.",
+   "Applicants are likely to have a degree in ecology, environmental science, forestry, economics, philosophy or a related quantitative or social science. No one is expected to arrive expert in every field; the supervisory team will support training in unfamiliar areas. Desirable skills include experience with statistical analysis or modelling (ideally in R or Python), confidence handling large or messy datasets, and an interest in uncertainty and how it shapes decisions. Familiarity with environmental economics, ecosystem services or nature markets would be an advantage, as would an interest in moral philosophy or environmental ethics.",
+   "Equally important are clear writing, critical thinking and the ability to construct and defend an argument. Because the project is co-developed with Forest Research and Forestry England, communication skills and enthusiasm for working with practitioners and stakeholders, including through a placement, are desirable."
+  ],
+  "institution": "st-andrews"
+ },
+ {
+  "code": "NG2714",
+  "department": "Department of Anthropology, Durham University",
+  "supervisors": [
+   {
+    "name": "Jo Setchell",
+    "affiliation": "Durham University",
+    "external": false
+   },
+   {
+    "name": "Lydia Cole",
+    "affiliation": "University of St Andrews",
+    "external": false
+   },
+   {
+    "name": "Jef Dupain",
+    "affiliation": "Royal Antwerp Zoo Foundation",
+    "external": true
+   },
+   {
+    "name": "Camille Pacou",
+    "affiliation": "Royal Antwerp Zoo Foundation",
+    "external": true
+   }
+  ],
+  "title": "Who Benefits, Who Decides? Co-producing Monitoring and Wellbeing Measures for Place-Based Conservation Credits",
+  "summary": [
+   "Nature markets increasingly finance biodiversity conservation, but their credibility depends on how commitments are monitored and benefits distributed. Standardised measures may overlook the priorities of marginalised communities whose participation makes conservation possible. This PhD will investigate how communities and conservation partners can co-produce locally appropriate approaches to monitoring conservation commitments and assessing community wellbeing.",
+   "The Royal Antwerp Zoo Foundation and its partners are implementing the Lomako Bonobo Living Landscape Project in the Democratic Republic of Congo. Its Bonobo Credits initiative provides payments for ecosystem services conditional on verified compliance with conservation commitments, including protecting bonobos and other threatened wildlife from hunting and conserving forest habitat. Community representatives decide which collective projects receive funding. In one community, agreements and compliance monitoring are established. In another, the programme is developing, offering opportunities to co-produce monitoring arrangements. Neighbouring communities and another bonobo conservation site have expressed interest in similar schemes. This wider interest highlights the potential relevance of locally bespoke approaches to conservation financing elsewhere, including sites protecting charismatic fauna such as primates.",
+   "The project has three objectives:",
+   "1. Work with community members, local development committees, and programme partners to co-produce locally appropriate approaches to monitoring compliance with conservation commitments, evaluating their feasibility, credibility and legitimacy, and the training, resources, labour and distribution of responsibilities required. The research will build on existing community monitoring arrangements, distinguishing between monitoring compliance with conservation commitments, which determines payments, and monitoring ecological outcomes, which assesses conservation effectiveness.",
+   "2. Investigate how community members define a better life and experience conservation payments and obligations, including differences associated with livelihoods, gender, generation and social position. Working with Mamans Protectrices des Bonobos (MPB), a local women’s association involved in bonobo conservation, and other community members, co-produce and pilot wellbeing indicators that reflect locally valued outcomes.",
+   "3. Integrate and evaluate co-produced approaches to monitoring conservation commitments and assessing wellbeing, identifying their usefulness for conservation payments and lessons for equitable nature markets elsewhere.",
+   "The student will combine ethnographic observation, interviews, participatory workshops and analysis of conservation agreements and ecological monitoring records in two communities at different stages of implementation. The research will examine who defines conservation success, how interests are represented, and whether locally generated evidence influences programme decisions. Integrating anthropological and ecological perspectives, it will investigate how nature markets can reconcile credible conservation evidence with locally defined priorities, generating insights applicable beyond bonobo conservation."
+  ],
+  "profile": [
+   "This project will appeal to you if you are strongly committed to equitable conservation and want to explore how conservation credits can work for both wildlife and the people who live alongside it. Through a bonobo conservation payment scheme in the Democratic Republic of Congo, you will work with communities and conservation partners to co-produce ways of monitoring conservation commitments and assessing wellbeing against outcomes that communities themselves define. You will investigate how the evidence generated through this collaboration can shape the way the programme works.",
+   "You may have a background in anthropology, human or environmental geography, development studies, or a related field. Experience with ethnography, qualitative interviewing, participatory workshops or qualitative analysis would be valuable. You’ll need to listen carefully and work collaboratively.",
+   "Fieldwork will involve spending time in rural communities in the remote Lomako landscape of the Congo Basin. You’ll observe how the programme works day to day, conduct interviews and work with community members, a local women’s conservation association, and programme partners. The Royal Antwerp Zoo Foundation will provide field infrastructure and logistical support. You’ll need to be comfortable living and working far from urban amenities."
+  ],
+  "institution": "durham"
+ }
+]
