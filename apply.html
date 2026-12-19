@@ -61,6 +61,11 @@
     </ul>
 
     <h3>Projects</h3>
+    <div class="filters" aria-label="Filter studentships">
+      <div class="filter-row"><span class="filter-label">Based at</span><span class="chips" id="ss-insts"></span></div>
+      <div class="filter-row"><label class="filter-label" for="ss-search">Search</label><input class="search" id="ss-search" type="search" placeholder="Title, supervisor, partner or keyword"></div>
+      <p class="count" id="ss-count"></p>
+    </div>
     <ul class="projects-list" id="studentship-list"></ul>
 
     <details class="fold">
@@ -180,7 +185,7 @@
 </footer>
 
 <script src="assets/common.js?v=41"></script>
-<script src="assets/studentships.js?v=41"></script>
+<script src="assets/studentships.js?v=42"></script>
 <script>
 (function () {
   const tabs = document.querySelectorAll(".tab");

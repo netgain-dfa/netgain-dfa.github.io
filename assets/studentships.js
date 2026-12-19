@@ -12,11 +12,11 @@
     flush();
     return html;
   }
-  fetch("data/studentships.json?v=" + DATA_V).then(r => r.json()).then(items => {
-    list.innerHTML = items.map(s => {
-      const lead = s.supervisors[0];
-      const team = s.supervisors.map(p => `<li>${esc(p.name)}, ${esc(p.affiliation)}</li>`).join("");
-      return `
+  let items = [], inst = null, query = "";
+  function row(s) {
+    const lead = s.supervisors[0];
+    const team = s.supervisors.map(p => `<li>${esc(p.name)}, ${esc(p.affiliation)}</li>`).join("");
+    return `
       <li class="project-row inst-${s.institution}">
         <button class="project-toggle" aria-expanded="false" aria-controls="ss-${s.code}">
           <span class="project-title"><span><span class="ss-code">${esc(s.code)}</span> ${esc(s.title)}</span></span>
@@ -30,7 +30,16 @@
           <p class="ss-apply"><a class="btn" href="${FORM}">Apply for ${esc(s.code)}</a></p>
         </div>
       </li>`;
-    }).join("");
+  }
+  function matches(s) {
+    if (inst && s.institution !== inst) return false;
+    if (!query) return true;
+    const hay = [s.code, s.title, s.department, ...s.supervisors.map(p => p.name + " " + p.affiliation), ...s.summary, ...s.profile].join(" ").toLowerCase();
+    return query.toLowerCase().split(/\s+/).every(w => hay.includes(w));
+  }
+  function render() {
+    const shown = items.filter(matches);
+    list.innerHTML = shown.length ? shown.map(row).join("") : '<li class="project-row"><p class="count">No studentships match.</p></li>';
     list.querySelectorAll(".project-toggle").forEach(b => b.addEventListener("click", () => {
       const open = b.getAttribute("aria-expanded") !== "true";
       list.querySelectorAll('.project-toggle[aria-expanded="true"]').forEach(o => {
@@ -44,6 +53,27 @@
       b.closest(".project-row").classList.toggle("open", open);
       if (open) history.replaceState(null, "", "#" + b.getAttribute("aria-controls").slice(3));
     }));
+    const c = document.getElementById("ss-count");
+    if (c) c.textContent = shown.length === items.length ? `${items.length} studentships` : `${shown.length} of ${items.length}`;
+  }
+  fetch("data/studentships.json?v=" + DATA_V).then(r => r.json()).then(data => {
+    items = data;
+    const chips = document.getElementById("ss-insts");
+    if (chips) Object.entries(INSTITUTIONS).forEach(([k, v]) => {
+      if (!items.some(s => s.institution === k)) return;
+      const b = document.createElement("button");
+      b.type = "button"; b.textContent = v; b.className = "chip inst-" + k;
+      b.setAttribute("aria-pressed", "false");
+      b.addEventListener("click", () => {
+        inst = inst === k ? null : k;
+        chips.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b && inst !== null));
+        render();
+      });
+      chips.appendChild(b);
+    });
+    const search = document.getElementById("ss-search");
+    if (search) search.addEventListener("input", e => { query = e.target.value.trim(); render(); });
+    render();
     // Deep link: apply.html#NG2701 opens that project
     const m = location.hash.match(/^#(NG\d{4})$/i);
     if (m) {
