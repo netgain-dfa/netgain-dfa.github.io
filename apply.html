@@ -41,6 +41,7 @@
 
   <div class="tabs" role="tablist" aria-label="Who are you">
     <button class="tab" role="tab" data-tab="students" aria-selected="true" aria-controls="panel-students">For students</button>
+    <button class="tab" role="tab" data-tab="details" aria-selected="false" aria-controls="panel-details">PhD details</button>
     <button class="tab" role="tab" data-tab="supervisors" aria-selected="false" aria-controls="panel-supervisors">For supervisors</button>
     <button class="tab" role="tab" data-tab="widening" aria-selected="false" aria-controls="panel-widening">Widening participation</button>
     <button class="tab" role="tab" data-tab="industry" aria-selected="false" aria-controls="panel-industry">Industry pathway</button>
@@ -68,27 +69,21 @@
     </div>
     <ul class="projects-list" id="studentship-list"></ul>
 
-    <details class="fold">
-      <summary>What is a NETGAIN PhD?</summary>
-      <p>All NETGAIN projects are defined by interdisciplinary, challenge-focused research on the science and practice of net gain and nature markets, supported by a training programme that builds awareness of the wide range of issues, disciplines and sectors needed to address these challenges. Each project is supervised by academics with distinct but complementary backgrounds from at least two NETGAIN universities, and at least one non-academic partner. Every student has the opportunity to take a placement with an external organisation.</p>
-    </details>
+    <p>Funding, eligibility and support for applicants are set out under <a href="#details" class="tab-link" data-tab="details">PhD details</a>. Questions to <a href="mailto:netgain@st-andrews.ac.uk?subject=NETGAIN%20studentship%20enquiry">netgain@st-andrews.ac.uk</a>.</p>
+  </section>
 
-    <details class="fold">
-      <summary>How does the funding work?</summary>
-      <p>All advertised projects have guaranteed funding for four years at the UKRI national rate. In 2026/27 this included a tax-free stipend of £21,805 paid monthly, tuition fees at the home rate, extensive research support funding, and support for an external placement of up to six months.</p>
-      <p>Part-time study is available at a minimum of 50%, with funding provided pro rata. Studentships can start at any point in the academic year, but October 2027 and January 2028 are preferred.</p>
-    </details>
-
-    <details class="fold">
-      <summary>Can international students apply?</summary>
-      <p>Yes, both home and international students can apply, but only a limited number of international fee waivers are available. If successful, neither the universities nor NETGAIN can cover additional costs of relocating to the UK, including visas and the immigration health surcharge (over £750 a year).</p>
-    </details>
-
-    <details class="fold">
-      <summary>Support for applicants from under-represented groups</summary>
-      <p>To address historical imbalances and build an inclusive culture across NETGAIN and its partner universities, we offer a priority interview scheme for home-award-eligible applicants who identify as Black, Asian and/or Minority Ethnic, and/or whose UK childhood (under 18) or UK school postcode is in POLAR4 quintile 1 or 2. Eligible applicants are also invited to a webinar to help them prepare for interview. The scheme is not open to international applicants. See <a href="#widening" class="tab-link" data-tab="widening">Widening participation</a> for details.</p>
-      <p>This year we will also support four ring-fenced studentships for home BAME applicants. Details will follow in January.</p>
-    </details>
+  <section id="panel-details" class="panel" role="tabpanel" hidden>
+    <h2>NETGAIN PhD details</h2>
+    <h3>What is a NETGAIN PhD?</h3>
+    <p>All NETGAIN projects are defined by interdisciplinary, challenge-focused research on the science and practice of net gain and nature markets, supported by a training programme that builds awareness of the wide range of issues, disciplines and sectors needed to address these challenges. Each project is supervised by academics with distinct but complementary backgrounds from at least two NETGAIN universities, and at least one non-academic partner. Every student has the opportunity to take a placement with an external organisation.</p>
+    <h3>How does the funding work?</h3>
+    <p>All advertised projects have guaranteed funding for four years at the UKRI national rate. In 2026/27 this included a tax-free stipend of £21,805 paid monthly, tuition fees at the home rate, extensive research support funding, and support for an external placement of up to six months.</p>
+    <p>Part-time study is available at a minimum of 50%, with funding provided pro rata. Studentships can start at any point in the academic year, but October 2027 and January 2028 are preferred.</p>
+    <h3>Can international students apply?</h3>
+    <p>Yes, both home and international students can apply, but only a limited number of international fee waivers are available. If successful, neither the universities nor NETGAIN can cover additional costs of relocating to the UK, including visas and the immigration health surcharge (over £750 a year).</p>
+    <h3>Support for applicants from under-represented groups</h3>
+    <p>To address historical imbalances and build an inclusive culture across NETGAIN and its partner universities, we offer a priority interview scheme for home-award-eligible applicants who identify as Black, Asian and/or Minority Ethnic, and/or whose UK childhood (under 18) or UK school postcode is in POLAR4 quintile 1 or 2. Eligible applicants are also invited to a webinar to help them prepare for interview. The scheme is not open to international applicants. See <a href="#widening" class="tab-link" data-tab="widening">Widening participation</a> for details.</p>
+    <p>This year we will also support four ring-fenced studentships for home BAME applicants. Details will follow in January.</p>
 
     <p>Questions to <a href="mailto:netgain@st-andrews.ac.uk?subject=NETGAIN%20studentship%20enquiry">netgain@st-andrews.ac.uk</a>.</p>
   </section>
@@ -197,7 +192,7 @@
     });
   }
   tabs.forEach(t => t.addEventListener("click", () => { show(t.dataset.tab); history.replaceState(null, "", "#" + t.dataset.tab); }));
-  function fromHash() { const h = location.hash.replace("#", ""); if (/^NG\d{4}$/i.test(h)) { show("students"); return; } if (["students","supervisors","widening","industry"].includes(h)) { show(h); window.scrollTo(0, 0); } }
+  function fromHash() { const h = location.hash.replace("#", ""); if (/^NG\d{4}$/i.test(h)) { show("students"); return; } if (["students","details","supervisors","widening","industry"].includes(h)) { show(h); window.scrollTo(0, 0); } }
   window.addEventListener("hashchange", fromHash);
   fromHash();
 })();
