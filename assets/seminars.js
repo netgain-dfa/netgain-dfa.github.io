@@ -19,11 +19,12 @@ fetch("data/seminars.csv?v=" + DATA_V).then(r => r.text()).then(text => {
   const tabs = document.querySelectorAll(".tab");
   let query = "";
 
+  const YT = '<svg class="yt" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="currentColor"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>';
   function links(s, isPast) {
     const out = [];
     if (!isPast && s.register) out.push(`<a href="${esc(s.register)}">Register</a>`);
     out.push(s.chapter ? `<a href="${esc(s.chapter)}">eBook chapter</a>` : `<span class="dead">eBook chapter</span>`);
-    if (isPast) out.push(s.recording ? `<a href="${esc(s.recording)}">Recording</a>` : `<span class="dead">Recording</span>`);
+    if (isPast) out.push(s.recording ? `<a class="rec" href="${esc(s.recording)}">${YT}Recording</a>` : `<span class="dead rec">${YT}Recording</span>`);
     return out.join(" · ");
   }
 
