@@ -187,6 +187,8 @@ p { margin: 0 0 1em; }
 .seminar-links { margin-top: 10px !important; font-size: 0.92rem; }
 .seminar-links .dead { color: #B9C2BE; }
 .seminar-links .rec { white-space: nowrap; }
+.yt-channel { margin: 4px 0 6px; }
+.yt-channel .yt { width: 1.35em; height: auto; vertical-align: -0.22em; margin-right: 0.4em; color: #FF0000; }
 .seminar-links .yt { width: 1.25em; height: auto; vertical-align: -0.2em; margin-right: 0.3em; color: #FF0000; }
 .seminar-links .dead .yt { color: #D3D9D6; }
 .empty { padding: 18px 0; color: var(--ink-2); font-size: 0.95rem; }
