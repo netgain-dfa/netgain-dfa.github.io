@@ -327,4 +327,7 @@ p { margin: 0 0 1em; }
 .ss-body p { margin: 0 0 0.7em; }
 .ss-body .plain { margin-bottom: 0.7em; }
 .ss-apply { margin-top: 1.1em !important; }
+.btn.btn-ghost { background: transparent; color: var(--link); box-shadow: inset 0 0 0 1.5px var(--link); margin-left: 8px; }
+.btn.btn-ghost:hover { background: var(--tag); color: var(--link); }
+@media (max-width: 640px) { .ss-apply .btn { display: block; text-align: center; margin: 0 0 8px; } }
 

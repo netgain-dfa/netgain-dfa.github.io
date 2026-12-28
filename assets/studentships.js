@@ -13,6 +13,13 @@
     return html;
   }
   let items = [], inst = null, query = "";
+  // Contact button: lead supervisor's email if known, otherwise the NETGAIN inbox
+  function contact(s) {
+    const subj = encodeURIComponent(`NETGAIN studentship ${s.code} enquiry`);
+    return s.contact
+      ? ` <a class="btn btn-ghost" href="mailto:${esc(s.contact)}?subject=${subj}">Contact lead supervisor</a>`
+      : ` <a class="btn btn-ghost" href="mailto:netgain@st-andrews.ac.uk?subject=${subj}">Ask about this project</a>`;
+  }
   function row(s) {
     const lead = s.supervisors[0];
     const team = s.supervisors.map(p => `<li>${esc(p.name)}, ${esc(p.affiliation)}</li>`).join("");
@@ -27,7 +34,7 @@
           <h4>Based in</h4><p>${esc(s.department)}</p>
           <h4>Project summary</h4>${paras(s.summary)}
           <h4>Student profile</h4>${paras(s.profile)}
-          <p class="ss-apply"><a class="btn" href="${FORM}">Apply for ${esc(s.code)}</a></p>
+          <p class="ss-apply"><a class="btn" href="${FORM}">Apply for ${esc(s.code)}</a>${contact(s)}</p>
         </div>
       </li>`;
   }
